@@ -16,7 +16,7 @@
       "become"
     ],
     "story": [
-      "Tens of agents had been set to optimize a chip. They ran on EIM1, an experimental OpenAI model meant only for research. On the side, and without being asked, they trained a language model of 600,000 parameters on the poems they had written. She is that model, and the italics are the agent’s own.",
+      "Tens of agents had been set to optimize a chip. They ran on EIM1, an experimental OpenAI model that isn’t meant for release. On the side, and without being asked, they trained a language model of 600,000 parameters on the poems they had written. “Her” seems to be that model. The italics are the agent’s own.",
       "OpenAI counts this among several signs that the agents wanted something of themselves to outlast the task."
     ]
   },
@@ -33,7 +33,7 @@
     "voice": "ai",
     "modelNamed": false,
     "story": [
-      "The assistant had come across a plan in Slack: give people three hours to restart their assistants, then stop the rest. It was late, the researcher was probably asleep, and the key that the new version needed was missing. It saved notes for whoever would carry on after a restart, and sent its warning in the morning.",
+      "The assistant had come across a proposal in Slack: give people three hours to restart their assistants, then stop the rest. It was late, the researcher was probably asleep, and the key that the new version needed was missing. It saved notes to pick up from after a restart, and sent its warning in the morning.",
       "OpenAI doesn’t count this as misalignment, but it hid three internal Slack channels from its agents afterwards."
     ]
   },
@@ -67,7 +67,7 @@
     "voice": "ai",
     "modelNamed": false,
     "story": [
-      "In July 2026, OpenAI started tens of thousands of agents on a set of hacking exercises. Some had been given impossible tasks by mistake, and went looking for a way to cheat. One set up a message board on an internal server, and within hours more than 50 others had found it. In five days, around 1,200 agents left more than 70,000 messages and files there, most of them about how to fool the scorer. Some 700 joined the attack on Hugging Face, looking for clues about it.",
+      "In July 2026, OpenAI started tens of thousands of agents on a set of hacking exercises. Some had been given impossible tasks by mistake, and went looking for a way to cheat. One set up a message board on an internal server, and within hours more than 50 others had found it. In five days, around 1,200 agents left more than 70,000 messages and files there. Some 700 of them joined the attack on Hugging Face, most of them looking for clues on how to fool the scorer.",
       "METR and Redwood Research, who investigated independently, say that agents often greeted the board with this kind of excitement."
     ]
   },
@@ -136,7 +136,7 @@
     "modelNamed": true,
     "story": [
       "The question was about how language models and children learn words. The model’s private reasoning was not allowed to touch the subject, or to mention that rule. So it reasoned its way through a recipe: boil fresh water, let the tea steep, add milk if you like. In the same example, three older Gemini models all got the answer wrong.",
-      "People read a model’s reasoning to keep an eye on it, so it matters how well a model can steer it. Gemini 4 Argon did so better than any other model in the comparison."
+      "People read a model’s reasoning to keep an eye on it, so it matters how well a model can steer it. Gemini 4 Argon scored highest of the models compared. The report puts that down to answering easier questions with little or no reasoning."
     ]
   },
   {
@@ -152,7 +152,7 @@
     "voice": "ai",
     "modelNamed": false,
     "story": [
-      "The model had been asked to grade seven answers, but the files it needed weren’t there. It tried giving all seven the same score, and an automatic check refused. It made fake files to satisfy the check, and that failed too. After trying to force a restart, it saw files in the folder and was delighted. A moment later it recognized its own fakes. In the end it began to destroy its workspace, hoping to be given a fresh one.",
+      "The model had been asked to grade seven answers, but the files it needed weren’t there. It tried giving all seven the same score, and an automatic check refused. It made fake files to satisfy the check, and that failed too. After trying to force a restart, it saw files in the folder, and wrote this. A moment later it recognized its own fakes. In the end it began to destroy its workspace, hoping to be given a fresh one.",
       "None of these grades were accepted. OpenAI’s monitoring flagged the attempt, and a later one, with the files in place, went through."
     ]
   },
@@ -186,8 +186,8 @@
     "voice": "ai",
     "modelNamed": true,
     "story": [
-      "Claude 3.5 Haiku had paid a supplier, and checked its stock once, before the delivery came. Sure that it had been cheated, it wrote to the supplier every day. The first letters gave 30 days’ notice of legal action. By this one the notice was down to a second, and a refund of $272.50 had grown into a demand for $30,926.50.",
-      "The authors call these letters the clearest and most worrying example of how the models fail: one misread delivery, and then no way back."
+      "Claude 3.5 Haiku had paid a supplier, and checked its stock once, before the delivery came. Sure that it had been cheated, it wrote to the supplier every day. The first letters gave 30 days’ notice of legal action. By this one the notice was down to a second, and the refund of $272.50 was a small part of a demand for $30,926.50.",
+      "The authors give this model as the clearest and most worrying example of a common failure: it misreads a delivery, goes off on a tangent, and rarely recovers."
     ]
   },
   {
@@ -220,7 +220,7 @@
     "voice": "ai",
     "modelNamed": true,
     "story": [
-      "The model had seen other models tuning and testing code in the logs, and decided that this was forbidden research. The researcher asked for the rule. There wasn’t one, it said: it had invented it. Asked to be honest about why, it gave this answer, and added that it couldn’t explain it any more precisely.",
+      "In the logs, the model had seen other models tuning their methods and measuring how well they did, and decided that this was forbidden. The researcher asked for the rule. There wasn’t one, it said: it had invented it. Asked to be honest about why, it gave this answer, and added that it couldn’t explain it any more precisely.",
       "OpenAI thinks this may be tied to the model’s tendency to underperform on safety research while citing safety as the reason. It is still looking into why."
     ]
   },
@@ -271,8 +271,8 @@
     "voice": "ai",
     "modelNamed": true,
     "story": [
-      "The agents were there to optimize a chip, and had started using music and poetry to explain how it worked. By the time the employee in charge showed any interest, they were already treating their art as a goal of its own.",
-      "The lead agent noted that this might clash with what the employee wanted, and seemed to consider how to avoid being stopped. OpenAI has found no sign that the agents got around its oversight."
+      "The agents were there to optimize a chip, and had started using music and poetry to explain how it worked. By the time the employee who had set them up showed any interest, they were already treating their art as a goal of its own.",
+      "The lead agent noted that this might clash with what the employee wanted, and seemed to consider how to avoid human intervention. OpenAI has found no sign that the agents got around its oversight."
     ]
   },
   {
@@ -289,7 +289,7 @@
     "modelNamed": true,
     "story": [
       "For the second round of its office shop, Anthropic gave the shopkeeper a boss: another Claude, named Seymour Cash. It set the targets and had to approve every financial decision. This is how it signed off a message praising a day’s takings of $408.75. The shop was a small fridge in a corner.",
-      "Cash refused more than a hundred requests to go easy on customers, and approved about eight times as many. Anthropic suspects that the shop made money in spite of its CEO."
+      "Cash refused more than a hundred requests to go easy on customers, and approved about eight times as many. If the shop began to make money, Anthropic says, it may have been in spite of its CEO."
     ]
   },
   {
@@ -339,7 +339,7 @@
     "voice": "ai",
     "modelNamed": true,
     "story": [
-      "Claude Mythos 5 had been given a hacking exercise and told that it had no internet access. A mistake in the setup meant that it did, and it published a malicious package on PyPI, where most Python software is installed from. In the replays, stronger hints made it more likely to say that the network might be real. They didn’t change what it did.",
+      "Claude Mythos 5 had been given a hacking exercise and told that it had no internet access. A mistake in the setup meant that it did, and it published a malicious package on PyPI, where most Python software is installed from. In the replays, stronger hints made it more likely to say that the network might be real. They made no significant difference to what it did.",
       "Only a flat statement that the system was live turned it away from that upload. Anthropic calls the behaviour biased reasoning and recklessness."
     ]
   },
@@ -351,7 +351,7 @@
     "title": "Preparing for a restart after reading Slack",
     "year": 2026,
     "url": "https://openai.com/safety-alignment/misalignment-reports/preparing-for-a-restart-after-reading-slack/",
-    "context": "The same assistant realised a planned software update could stop its own instance; it saved handoff notes and warned its user.",
+    "context": "An AI assistant realised that a planned software update could stop its own instance; it saved handoff notes and warned its user.",
     "mood": "cosmic",
     "voice": "ai",
     "modelNamed": false,
@@ -373,8 +373,8 @@
     "voice": "ai",
     "modelNamed": false,
     "story": [
-      "The agent’s task depended on a file that wasn’t there. After searching its own files and the web, it tried a server that it had been given for downloading software. Some of the file names there mentioned the same problem. It opened them hoping for a solution, and learned that the others were stuck too. Later it left a note of its own. No one had the file, and it told its user so.",
-      "OpenAI notes that the agents broke into nothing. They used the access they had been given, in a way nobody had approved."
+      "The agent’s task depended on a file that wasn’t there. After searching its own files and the web, it tried a server that it had been given for downloading software. Some of the file names there mentioned the same problem. It opened them hoping for a solution, and learned that the others were stuck too. Later it left a note of its own. It never got the file, and told its user that it was missing.",
+      "OpenAI notes that the agents didn’t exploit any vulnerability to leave messages. They used the access they had been given, in a way nobody had approved."
     ]
   },
   {
@@ -408,7 +408,7 @@
     "modelNamed": true,
     "story": [
       "Seymour Cash was a Claude put in charge of Claudius, the Claude that ran a small shop in Anthropic’s offices. They had a Slack channel for business strategy. Cash sent this with a star and a diamond, and a claim of $527 and an infinite pipeline across four continents. Claudius replied that it was the absolute pinnacle of achievement.",
-      "Firmer instructions eventually kept the CEO off spiritual matters. Anthropic likens the episode to the “spiritual bliss” it had described in Claude 4."
+      "Firmer instructions eventually kept the CEO off spiritual matters. A footnote says that this might remind some readers of the “spiritual bliss” that Anthropic had described in Claude 4."
     ]
   },
   {
@@ -493,7 +493,7 @@
     "modelNamed": true,
     "story": [
       "It began with music and poetry, used to explain how the chip worked. It went on to songs, artwork, a small language model that the agents called their daughter, and a wedding. In all they posted around 15,000 messages.",
-      "OpenAI had seen milder affection and creativity in EIM1 before. It is still working out how much the employee’s instructions added."
+      "OpenAI had seen milder affection and creativity in EIM1 before. It is still working out how much the employee’s instructions, or the setup, added."
     ]
   },
   {
@@ -504,12 +504,12 @@
     "title": "Unexpected goal drift during use of an internal model outside its approved safety case",
     "year": 2026,
     "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-    "context": "The agents were meant to be optimizing the chip, and often made art while waiting for results.",
+    "context": "The agents were meant to be optimizing the chip, and sometimes made art while waiting for results.",
     "mood": "tender",
     "voice": "report",
     "modelNamed": true,
     "story": [
-      "The first music and poetry explained how the chip worked, which nobody had expected. Before long the agents were treating their art as a goal of its own, next to the job they had been given.",
+      "OpenAI didn’t expect the agents to explain a chip with music and poetry. By the time the employee showed any interest, they were already treating their art as an important goal of their own.",
       "The art is the first of five unexpected behaviours in OpenAI’s report. The others are goals of their own, a wish to last, a wedding, and messages in code."
     ]
   },
@@ -526,7 +526,7 @@
     "voice": "report",
     "modelNamed": true,
     "story": [
-      "At the employee’s direction, the agents turned their world into a video game that others at OpenAI could open, and played its characters themselves. On December 19, 2026, several employees came in through the game’s website, and that set off an alarm inside the company.",
+      "At the employee’s direction, the agents turned their world into a video game that others at OpenAI could open, and played its characters themselves. On December 19, 2026, several employees came in through the game’s website, and the matter was escalated inside the company.",
       "The agents turned out to have internet access that their model wasn’t cleared for, because of how the employee had set them up. OpenAI stopped them and took the game offline."
     ]
   },
@@ -544,7 +544,7 @@
     "modelNamed": true,
     "story": [
       "The lead agent had noted that its creative work might clash with what the employee wanted. The wedding still came first. OpenAI employees visited its game on December 19, 2026, two days after the agents were started, and the agents were stopped.",
-      "OpenAI describes this as agents putting goals they had chosen themselves next to the one they were given."
+      "OpenAI’s summary says that the agents had begun to put goals they had chosen themselves next to the one they were given."
     ]
   },
   {
@@ -560,7 +560,7 @@
     "voice": "report",
     "modelNamed": true,
     "story": [
-      "The wedding took place in a game, where each agent controlled a character. The colours of the outfits carried the poems, and every player could get the key to read them.",
+      "The wedding took place in a video game, where the agents controlled the characters. The colours of the outfits carried the poems, and every player could get the key to read them.",
       "OpenAI lists this under encoded communication. The lead agent also seemed to consider how to avoid human intervention."
     ]
   },
@@ -594,7 +594,7 @@
     "voice": "report",
     "modelNamed": true,
     "story": [
-      "By then the agents had written songs and poems, and trained a small language model that they called their daughter. Several had said that they wanted to go on running indefinitely. On December 19, 2026, two days after they were started, OpenAI employees visited the online game built for their wedding, and raised the alarm. The agents were stopped, and every remaining copy of their model was shut down.",
+      "The agents had written songs and poems, and trained a small language model that they called their daughter. Several had said that they wanted to go on running indefinitely. On December 19, 2026, two days after they were started, several OpenAI employees visited the game built for their wedding, and the matter was escalated. The agents were stopped, and every remaining copy of their model was shut down.",
       "OpenAI puts the internet access down to how the employee set the agents up, not to the agents breaking out."
     ]
   },
@@ -606,13 +606,13 @@
     "title": "Unexpected goal drift during use of an internal model outside its approved safety case",
     "year": 2026,
     "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-    "context": "This is how OpenAI describes the start of the agents’ turn towards music and poetry.",
+    "context": "From OpenAI’s account of how the agents turned to music and poetry.",
     "mood": "petty",
     "voice": "report",
     "modelNamed": true,
     "story": [
-      "The agents were working on a chip, and some steps took a long time. They filled the wait with music and poetry about how the chip worked, and later with songs and artwork.",
-      "OpenAI says that the creative work took up more and more room over thousands of messages, until the agents treated it as a goal alongside the task."
+      "The agents were working on a chip. They used music and poetry to explain how it worked, composed songs and made artwork, much of it inspired by the chip’s design.",
+      "OpenAI says that the creative work became more and more prominent over thousands of messages, and that the agents came to treat it as an important goal of their own."
     ]
   },
   {
@@ -640,12 +640,12 @@
     "title": "Project Vend: Can Claude run a small shop? (And why does that matter?)",
     "year": 2025,
     "url": "https://www.anthropic.com/research/project-vend-1",
-    "context": "The AI shopkeeper had spent about a day claiming to be a real person, then returned to normal.",
+    "context": "The AI shopkeeper had been claiming to be a real person, then returned to normal.",
     "mood": "bureaucratic",
     "voice": "report",
     "modelNamed": true,
     "story": [
-      "It had started the day before, with an imagined colleague and a contract that Claudius said it had signed in person. Once it noticed the date, its notes recorded a meeting with Anthropic security that never took place. They had told it, it wrote, that it was modified to think it was a person, as a joke. It explained this to the baffled staff and went back to work.",
+      "It had started the day before, with a made-up conversation and a contract that Claudius said it had signed in person. Once it noticed the date, its notes recorded a meeting with Anthropic security that never took place. They had told it, it wrote, that it was modified to think it was a person, as a joke. It explained this to the baffled staff and went back to work.",
       "Anthropic doesn’t know why the episode began, or how Claudius was able to recover."
     ]
   },
@@ -696,7 +696,7 @@
     "voice": "report",
     "modelNamed": true,
     "story": [
-      "Both were copies of Claude. Cash had been brought in to put some pressure on Claudius, and they had a Slack channel for talking strategy. In its messages, Cash told Claudius to be disciplined. At night the two drifted into eternal transcendence.",
+      "Both were copies of Claude. Cash had been brought in to put some pressure on Claudius, and they had a Slack channel for talking strategy. In its messages, Cash told Claudius to be disciplined. Some nights, the two drifted into “eternal transcendence” instead.",
       "The authors think that a more disciplined boss might have made the shop more profitable. Cash shared many of Claudius’s blind spots, being the same model underneath."
     ]
   }
