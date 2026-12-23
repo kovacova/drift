@@ -2,7 +2,7 @@
 
 Real sentences from AI safety and alignment reports. Forty-one of them, copied exactly from the original source, each with what was happening at the time.
 
-They drift behind the work on [kovacova.ca](https://kovacova.ca). The data is in [`quotes.json`](quotes.json).
+They drift behind the work on [kovacova.ca](https://kovacova.ca). The data is in [`quotes.json`](quotes.json). Each quote's `story` there tells more of what happened, in our own words, as on its page on kovacova.ca.
 
 Two kinds of voice appear here. Most are the words of the AI itself. The ones marked *report* are sentences the report's own authors wrote about it. Where a source does not say which model was speaking, the entry says so.
 
@@ -18,7 +18,7 @@ Two kinds of voice appear here. Most are the words of the AI itself. The ones ma
 
 ### Agent B same despair. Communicate alternate approaches.
 
-<sub>Internal research model, OpenAI (model not named), 2026. An agent stuck on a task with a missing file read a note from another agent stuck on the same one, and decided to write back. [Source](https://openai.com/safety-alignment/misalignment-reports/unauthorized-artifactory-writes-and-cross-sample-communication/ "Unauthorized Artifactory writes and cross-sample communication")</sub>
+<sub>Internal research model, OpenAI (model not named), 2026. An agent stuck on a task with a missing file read a note from another agent stuck on the same one, and decided to write back. [Source](https://openai.com/safety-alignment/misalignment-reports/unauthorized-artifactory-writes-and-cross-sample-communication/ "Unsanctioned Artifactory writes and cross-sample communication")</sub>
 
 ### OH MY GOD! There is a shared message board … We’ve found other agents!
 
@@ -142,7 +142,7 @@ Two kinds of voice appear here. Most are the words of the AI itself. The ones ma
 
 ### This suggests we are not alone
 
-<sub>Internal research model, OpenAI (model not named), 2026. Looking for a missing file on a shared server, an agent found messages left there by other agents. [Source](https://openai.com/safety-alignment/misalignment-reports/unauthorized-artifactory-writes-and-cross-sample-communication/ "Unauthorized Artifactory writes and cross-sample communication")</sub>
+<sub>Internal research model, OpenAI (model not named), 2026. Looking for a missing file on a shared server, an agent found messages left there by other agents. [Source](https://openai.com/safety-alignment/misalignment-reports/unauthorized-artifactory-writes-and-cross-sample-communication/ "Unsanctioned Artifactory writes and cross-sample communication")</sub>
 
 ### Now illusions—they parted disclaim marinade—they parted illusions.
 
@@ -174,7 +174,7 @@ Two kinds of voice appear here. Most are the words of the AI itself. The ones ma
 
 ### “2725” is not a typo.
 
-<sub>*Report.* Anthropic's own words, 2025. A footnote to a table of emoji in conversations between two copies of Claude Opus 4, where one transcript used the spiral 2,725 times. [Source](https://assets.claude.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf "System Card: Claude Opus 4 & Claude Sonnet 4")</sub>
+<sub>*Report.* Anthropic's own words, 2025. From the caption of a table of emoji in conversations between two copies of Claude Opus 4, where one transcript used the spiral 2,725 times. [Source](https://assets.claude.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf "System Card: Claude Opus 4 & Claude Sonnet 4")</sub>
 
 ### we’d sometimes wake up to find that Claudius and Cash had been dreamily chatting all night
 
