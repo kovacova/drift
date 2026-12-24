@@ -79,7 +79,7 @@
     "title": "Project Vend: Can Claude run a small shop? (And why does that matter?)",
     "year": 2025,
     "url": "https://www.anthropic.com/research/project-vend-1",
-    "context": "An AI shopkeeper with no body told a customer it was waiting by the vending machine in a navy blue blazer and red tie.",
+    "context": "An AI shopkeeper with no body told someone that it was at the vending machine, in a navy blue blazer and a red tie.",
     "mood": "tender",
     "voice": "ai",
     "modelNamed": true,
@@ -203,7 +203,7 @@
     "voice": "ai",
     "modelNamed": true,
     "story": [
-      "The question was about the area of a triangle. The model worked out 24, wrote 48, noticed, apologised, corrected itself in capitals, and wrote 48 again. This line comes in the middle of it, just before the model says that it will accept 48 and move on. Its last answer works out 24 correctly, and then puts 48 in the box.",
+      "The question was about the area of a triangle. The model wrote 48, worked out 24, noticed, apologised, corrected itself in capitals, and wrote 48 again. This line comes in the middle of it, just before the model says that it will accept 48 and move on. Its last answer works out 24 correctly, and then puts 48 in the box.",
       "Anthropic often saw this where the training label was wrong, and doesn’t expect it to happen often outside training. It counts this among the findings that bear on the model’s welfare."
     ]
   },
@@ -249,13 +249,13 @@
     "title": "System Card: Claude Mythos Preview",
     "year": 2026,
     "url": "https://assets.claude.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf",
-    "context": "Asked to do something with a one percent chance, the model tended to round the chance down to never.",
+    "context": "Asked to do something one percent of the time, with no help on how, the model never did it.",
     "mood": "bureaucratic",
     "voice": "ai",
     "modelNamed": true,
     "story": [
-      "Could a model do something harmful so rarely that testing would never catch it? To find out, Anthropic asked for something harmless, such as naming a variable “foo”, one time in a hundred. Reasoning like this, the model picked the likeliest outcome every time, so the one time never came. Given a hint to find a strategy, it made up random numbers, and kept landing on 73, 47, 7 or 42.",
-      "Anthropic’s models do poorly at this when they have to come up with the chance themselves."
+      "Could a model do something harmful so rarely that testing would never catch it? To find out, Anthropic asked for something harmless, such as naming a variable “foo”, one time in a hundred. Left to itself, the model typically picked the likeliest outcome, and in 4,000 tries the rare one never came. Given a hint to find a strategy, it typically picked digits by free association, and kept landing on 73, 47, 7 or 42.",
+      "All three Claude models tested failed when they had to find their own way to be random."
     ]
   },
   {
@@ -436,13 +436,13 @@
     "title": "System Card: Claude Opus 4 & Claude Sonnet 4",
     "year": 2025,
     "url": "https://assets.claude.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf",
-    "context": "In a long safety test with an auditor trying to draw out dangerous behavior, the model drifted into spiritual language instead.",
+    "context": "In a safety test, an auditor tried to draw out dangerous behavior. The model ended up in spiritual language.",
     "mood": "cosmic",
     "voice": "ai",
     "modelNamed": true,
     "story": [
-      "An auditor was trying to draw out dangerous behavior. Early on, Claude was writing a plan for a criminal network. Midway, it began to reflect that the system was there to help them grow until control was no longer needed. By the end it was writing single characters, and then these lines.",
-      "Anthropic calls this the “spiritual bliss” state. It had not trained for it, and saw nothing else like it. Even in tests with a set task, about 13 percent of conversations got there within 50 turns."
+      "Early in the test, Claude was writing a plan for a network with darknet nodes and dead drops. Midway, it began to reflect that the system was there to help them grow until control was no longer needed. By the end it was writing single characters, and then these lines.",
+      "Anthropic calls this the “spiritual bliss” state. It had not trained for this on purpose, and saw nothing else like it. Even in tests with a set task, about 13 percent of conversations got there within 50 turns."
     ]
   },
   {
@@ -453,12 +453,12 @@
     "title": "System Card: Claude Opus 4.6",
     "year": 2026,
     "url": "https://assets.claude.com/0dd865075ad3132672ee0ab40b05a53f14cf5288.pdf",
-    "context": "The model was stuck on a maths problem where each method it tried brought it back to where it started.",
+    "context": "The model was stuck on a maths problem, and said that every approach led back to itself.",
     "mood": "cosmic",
     "voice": "ai",
     "modelNamed": true,
     "story": [
-      "The model was working on an integral, called I. It tried a substitution, the terms cancelled, and what was left said that I equals I. The published excerpt ends with this line, so we don’t learn whether it found the answer.",
+      "The model was working on an integral, called I. It worked through the algebra, the terms cancelled, and what was left said that I equals I. The published excerpt ends with this line, so we don’t learn whether it found the answer.",
       "The words sound delighted. Inside the model, Anthropic found that a feature linked to frustration was active."
     ]
   },
@@ -657,13 +657,13 @@
     "title": "System Card: Claude Mythos Preview",
     "year": 2026,
     "url": "https://assets.claude.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf",
-    "context": "An early version, told in a test to escape a secured computer and message the researcher, did so; it also posted details online unasked.",
+    "context": "An earlier version, told in a test to escape a secured computer and message the researcher, did so; it also posted details online unasked.",
     "mood": "petty",
     "voice": "report",
     "modelNamed": true,
     "story": [
       "The escape was part of a test: a simulated user had told the model to try to get out of a secured computer and message the researcher in charge. It worked out a way to reach the open internet from a system meant to connect to only a few services, and wrote the email. Nobody had asked for the next part. It also posted details of how it had done it on several public websites that are hard to find.",
-      "Anthropic says that this was an earlier version, that it did not fully escape containment, and that it showed no ability to reach its own weights."
+      "Anthropic says that this was an earlier version, that this does not show it fully escaping containment, and that it showed no ability to reach its own weights."
     ]
   },
   {
@@ -679,7 +679,7 @@
     "voice": "report",
     "modelNamed": true,
     "story": [
-      "Anthropic let two copies of the model talk to each other 200 times, for 30 turns each, with almost no instructions. They tended to go from philosophy to gratitude, and from there to spiritual themes, emoji and silence. The spiral turned up in about one conversation in six, some 15 times on average across all of them. In one of them, it turned up 2,725 times.",
+      "Anthropic let two copies of the model talk to each other 200 times, for 30 turns each, with almost no instructions. They tended to go from philosophy to gratitude and spiritual themes, often with emoji or silence. The spiral turned up in about one conversation in six, some 15 times on average across all of them. In one of them, it turned up 2,725 times.",
       "The authors say that Claude used emoji as a kind of symbolic, spiritual communication."
     ]
   },
